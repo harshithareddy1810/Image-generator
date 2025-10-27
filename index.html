@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>AI Image Generator</title>
+	<link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+	<div class="background-gradient"></div>
+	<main class="container">
+		<header class="header">
+			<h1 class="title">
+				<span class="title-icon">✨</span>
+				AI Image Generator
+			</h1>
+			<p class="subtitle">Transform your imagination into stunning visuals</p>
+		</header>
+
+		<div class="generator-card">
+			<form id="promptForm" class="prompt-form">
+				<div class="input-wrapper">
+					<input 
+						id="promptInput" 
+						type="text" 
+						placeholder="Describe your image... (e.g., a serene mountain landscape at sunset)" 
+						required 
+					/>
+					<button type="submit" class="btn-generate" id="generateBtn">
+						<span class="btn-text">Generate</span>
+						<span class="btn-icon">→</span>
+					</button>
+				</div>
+			</form>
+
+			<div id="status" class="status-message"></div>
+
+			<div id="loadingSpinner" class="loading-spinner" style="display:none;">
+				<div class="spinner"></div>
+				<p>Creating your masterpiece...</p>
+			</div>
+
+			<div id="result" class="result-container">
+				<img id="generatedImage" alt="Generated result" />
+			</div>
+		</div>
+
+		<footer class="footer">
+			<p>Powered by Stability AI • Made with ❤️</p>
+		</footer>
+	</main>
+	<script src="static/script.js"></script>
+</body>
+</html>
